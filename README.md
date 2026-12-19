@@ -29,8 +29,16 @@
 
 ---
 
-> 🎬 **Video del robot real:** [ver en YouTube](YOUTUBE_PROYECTO) · copia en el repositorio: [`media/video/video_proyecto_final.mp4`](media/video/video_proyecto_final.mp4)
->
+## 🎬 Video del robot real
+
+<div align="center">
+<a href="https://youtu.be/EsncyffN6Q4"><img src="https://img.youtube.com/vi/EsncyffN6Q4/maxresdefault.jpg" alt="Ver el video en YouTube" width="70%"></a>
+
+**[▶ Ver en YouTube: Rutina de verificación de tuberías PVC - Phantom Pincher X100](https://youtu.be/EsncyffN6Q4)**
+
+<sub>El video inicia con la introducción de LabSIR. Copia en el repositorio: <a href="media/video/video_proyecto_final.mp4"><code>media/video/video_proyecto_final.mp4</code></a></sub>
+</div>
+
 > 📑 **Presentación:** [`docs/Estacion4_Pincher_P4.pptx`](docs/Estacion4_Pincher_P4.pptx) · 📄 **Informe técnico:** [`docs/Informe_tecnico_PhantomX_Pincher_vision_ROS2.pdf`](docs/Informe_tecnico_PhantomX_Pincher_vision_ROS2.pdf)
 
 ## Contenido
